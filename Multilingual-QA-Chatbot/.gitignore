@@ -1,0 +1,27 @@
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+
+# Database
+chatbot.db
+*.db
+
+# Test and temporary files
+.pytest_cache/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+[
+    {
+        "id": "cloth_001",
+        "question": "What sizes are available?",
+        "answer": "We offer small, medium, large and extra-large sizes. Availability depends on the product."
+    },
+    {
+        "id": "cloth_002",
+        "question": "What is your return policy?",
+        "answer": "Unused products can be returned within seven days with the original receipt."
+    }
+]

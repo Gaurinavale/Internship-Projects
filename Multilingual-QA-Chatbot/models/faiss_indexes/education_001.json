@@ -1,0 +1,12 @@
+[
+    {
+        "id": "edu_001",
+        "question": "What courses are available?",
+        "answer": "We offer undergraduate, postgraduate and professional certification courses."
+    },
+    {
+        "id": "edu_002",
+        "question": "How can I apply for admission?",
+        "answer": "You can apply through the admission section of our website."
+    }
+]

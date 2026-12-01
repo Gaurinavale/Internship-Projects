@@ -1,0 +1,17 @@
+[
+    {
+        "id": "med_001",
+        "question": "What services does the clinic provide?",
+        "answer": "Our clinic provides general consultation, health checkups and specialist appointments."
+    },
+    {
+        "id": "med_002",
+        "question": "How can I book an appointment?",
+        "answer": "You can book an appointment by contacting our clinic reception."
+    },
+    {
+        "id": "med_003",
+        "question": "What are the clinic opening hours?",
+        "answer": "Our clinic is open from 9 AM to 6 PM, Monday to Saturday."
+    }
+]

@@ -1,0 +1,234 @@
+text,intent
+Hello,greeting
+Hi there,greeting
+Good morning,greeting
+नमस्ते,greeting
+नमस्कार,greeting
+हैलो,greeting
+नमस्कार,greeting
+तुम्हाला नमस्कार,greeting
+हॅलो,greeting
+வணக்கம்,greeting
+வணக்கம் உங்களுக்கு,greeting
+ஹலோ,greeting
+నమస్కారం,greeting
+మీకు నమస్కారం,greeting
+హలో,greeting
+Thank you,thanks
+Thanks a lot,thanks
+I appreciate your help,thanks
+धन्यवाद,thanks
+बहुत बहुत धन्यवाद,thanks
+आपकी मदद के लिए धन्यवाद,thanks
+धन्यवाद,thanks
+खूप खूप धन्यवाद,thanks
+मदतीबद्दल धन्यवाद,thanks
+நன்றி,thanks
+மிக்க நன்றி,thanks
+உதவிக்கு நன்றி,thanks
+ధన్యవాదాలు,thanks
+చాలా ధన్యవాదాలు,thanks
+మీ సహాయానికి ధన్యవాదాలు,thanks
+Bye,goodbye
+Goodbye,goodbye
+See you later,goodbye
+अलविदा,goodbye
+फिर मिलेंगे,goodbye
+बाय,goodbye
+पुन्हा भेटू,goodbye
+निरोप,goodbye
+बाय,goodbye
+போய் வருகிறேன்,goodbye
+மீண்டும் சந்திப்போம்,goodbye
+சென்று வருகிறேன்,goodbye
+మళ్ళీ కలుద్దాం,goodbye
+వెళ్ళి వస్తాను,goodbye
+బై,goodbye
+What are your opening hours?,business_hours
+When do you open?,business_hours
+Are you open today?,business_hours
+आपके खुलने का समय क्या है?,business_hours
+आप कब खुलते हैं?,business_hours
+क्या आप आज खुले हैं?,business_hours
+तुमची वेळ काय आहे?,business_hours
+तुम्ही कधी उघडता?,business_hours
+आज तुम्ही सुरू आहात का?,business_hours
+உங்கள் கடை திறக்கும் நேரம் என்ன?,business_hours
+நீங்கள் எப்போது திறப்பீர்கள்?,business_hours
+இன்று திறந்திருக்கிறீர்களா?,business_hours
+మీరు ఎప్పుడు తెరుస్తారు?,business_hours
+మీ పని వేళలు ఏమిటి?,business_hours
+ఈరోజు తెరిచి ఉంటారా?,business_hours
+How can I contact you?,contact
+Give me your contact details,contact
+What is your phone number?,contact
+आपसे कैसे संपर्क करें?,contact
+आपका फोन नंबर क्या है?,contact
+आपकी संपर्क जानकारी दें,contact
+तुमच्याशी संपर्क कसा करू?,contact
+तुमचा फोन नंबर काय आहे?,contact
+तुमची संपर्क माहिती द्या,contact
+உங்களை எப்படி தொடர்பு கொள்வது?,contact
+உங்கள் தொலைபேசி எண் என்ன?,contact
+தொடர்பு விவரங்களைத் தரவும்,contact
+మిమ్మల్ని ఎలా సంప్రదించాలి?,contact
+మీ ఫోన్ నంబర్ ఏమిటి?,contact
+మీ సంప్రదింపు వివరాలు ఇవ్వండి,contact
+I want to talk to a human,human_support
+Can I speak to an agent?,human_support
+Connect me to customer support,human_support
+मुझे किसी व्यक्ति से बात करनी है,human_support
+मुझे कस्टमर सपोर्ट से जोड़ें,human_support
+क्या मैं किसी कर्मचारी से बात कर सकता हूँ?,human_support
+मला एखाद्या व्यक्तीशी बोलायचे आहे,human_support
+मला ग्राहक सेवेशी जोडा,human_support
+मला कर्मचाऱ्याशी बोलायचे आहे,human_support
+நான் ஒருவரிடம் பேச வேண்டும்,human_support
+வாடிக்கையாளர் உதவியாளருடன் இணைக்கவும்,human_support
+ஒரு பணியாளரிடம் பேச முடியுமா?,human_support
+నేను ఒక వ్యక్తితో మాట్లాడాలి,human_support
+కస్టమర్ సపోర్ట్‌తో కనెక్ట్ చేయండి,human_support
+సిబ్బందితో మాట్లాడవచ్చా?,human_support
+
+See you tomorrow,goodbye
+Talk to you later,goodbye
+Have a nice day,goodbye
+Take care,goodbye
+Catch you later,goodbye
+See you soon,goodbye
+कल मिलते हैं,goodbye
+फिर बात करेंगे,goodbye
+उद्या भेटू,goodbye
+नंतर बोलू,goodbye
+நாளை சந்திப்போம்,goodbye
+பிறகு பேசலாம்,goodbye
+రేపు కలుద్దాం,goodbye
+తర్వాత మాట్లాడుదాం,goodbye
+I need your phone number,contact
+Please share your contact details,contact
+Where can I find your email address?,contact
+मुझे आपका मोबाइल नंबर चाहिए,contact
+मुझे संपर्क जानकारी चाहिए,contact
+मला तुमचा संपर्क क्रमांक द्या,contact
+तुमचा ईमेल पत्ता काय आहे?,contact
+तुमच्याशी संपर्क साधायचा आहे,contact
+உங்கள் தொடர்பு எண் வேண்டும்,contact
+உங்கள் மின்னஞ்சல் முகவரி என்ன?,contact
+మీ ఫోన్ నంబర్ కావాలి,contact
+మీ ఇమెయిల్ చిరునామా ఏమిటి?,contact
+I need help from customer service,human_support
+Please connect me with a support agent,human_support
+मुझे सहायता कर्मचारी से बात करनी है,human_support
+मला ग्राहक सेवा प्रतिनिधीशी बोलायचे आहे,human_support
+வாடிக்கையாளர் சேவை பிரதிநிதியுடன் பேச வேண்டும்,human_support
+కస్టమర్ సేవా ప్రతినిధితో మాట్లాడాలి,human_support
+Do you provide home delivery?,home_delivery
+Can you deliver to my home?,home_delivery
+Is home delivery available?,home_delivery
+क्या आप होम डिलीवरी करते हैं?,home_delivery
+क्या आप घर पर सामान पहुंचाते हैं?,home_delivery
+तुम्ही होम डिलिव्हरी देता का?,home_delivery
+तुम्ही घरी सामान पोहोचवता का?,home_delivery
+घरपोच डिलिव्हरी उपलब्ध आहे का?,home_delivery
+வீட்டிற்கு டெலிவரி செய்கிறீர்களா?,home_delivery
+நீங்கள் வீட்டிற்கு பொருட்களை வழங்குகிறீர்களா?,home_delivery
+మీరు ఇంటికి డెలివరీ చేస్తారా?,home_delivery
+మీరు ఇంటి వద్దకు వస్తువులను పంపిస్తారా?,home_delivery
+I need help from customer service,human_support
+Please connect me with a support agent,human_support
+मुझे सहायता कर्मचारी से बात करनी है,human_support
+मला ग्राहक सेवा प्रतिनिधीशी बोलायचे आहे,human_support
+வாடிக்கையாளர் சேவை பிரதிநிதியுடன் பேச வேண்டும்,human_support
+కస్టమర్ సేవా ప్రతినిధితో మాట్లాడాలి,human_support
+Do you provide home delivery?,home_delivery
+Can you deliver to my home?,home_delivery
+Is home delivery available?,home_delivery
+क्या आप होम डिलीवरी करते हैं?,home_delivery
+क्या आप घर पर सामान पहुंचाते हैं?,home_delivery
+तुम्ही होम डिलिव्हरी देता का?,home_delivery
+तुम्ही घरी सामान पोहोचवता का?,home_delivery
+घरपोच डिलिव्हरी उपलब्ध आहे का?,home_delivery
+வீட்டிற்கு டெலிவரி செய்கிறீர்களா?,home_delivery
+நீங்கள் வீட்டிற்கு பொருட்களை வழங்குகிறீர்களா?,home_delivery
+మీరు ఇంటికి డెలివరీ చేస్తారా?,home_delivery
+మీరు ఇంటి వద్దకు వస్తువులను పంపిస్తారా?,home_delivery
+
+Do you have appointments available?,appointment_booking
+How can I book an appointment?,appointment_booking
+I want to schedule a clinic visit,appointment_booking
+क्या मैं अपॉइंटमेंट बुक कर सकता हूँ?,appointment_booking
+मुझे डॉक्टर से मिलने का समय चाहिए,appointment_booking
+मला अपॉइंटमेंट बुक करायची आहे,appointment_booking
+मी भेटीची वेळ कशी ठरवू?,appointment_booking
+நான் சந்திப்பை முன்பதிவு செய்ய விரும்புகிறேன்,appointment_booking
+மருத்துவரை சந்திக்க நேரம் வேண்டும்,appointment_booking
+నేను అపాయింట్‌మెంట్ బుక్ చేయ விரும்புகிறேன்,appointment_booking
+నాకు డాక్టర్‌ను కలిసే సమయం కావాలి,appointment_booking
+What courses do you offer?,course_information
+Tell me about your courses,course_information
+Which courses are available?,course_information
+आप कौन से कोर्स प्रदान करते हैं?,course_information
+आपके पास कौन से पाठ्यक्रम हैं?,course_information
+तुम्ही कोणते कोर्स देता?,course_information
+तुमच्याकडे कोणते अभ्यासक्रम उपलब्ध आहेत?,course_information
+நீங்கள் என்ன படிப்புகளை வழங்குகிறீர்கள்?,course_information
+என்னென்ன பாடநெறிகள் உள்ளன?,course_information
+మీరు ఏ కోర్సులను అందిస్తున్నారు?,course_information
+మీ దగ్గర ఏ కోర్సులు ఉన్నాయి?,course_information
+Can I return a product?,return_policy
+What is your return policy?,return_policy
+How can I return an item?,return_policy
+क्या मैं उत्पाद वापस कर सकता हूँ?,return_policy
+आपकी वापसी नीति क्या है?,return_policy
+मी वस्तू परत करू शकतो का?,return_policy
+तुमचे रिटर्न धोरण काय आहे?,return_policy
+நான் பொருளை திருப்பித் தரலாமா?,return_policy
+உங்கள் திரும்பப்பெறும் கொள்கை என்ன?,return_policy
+నేను వస్తువును తిరిగి ఇవ్వవచ్చా?,return_policy
+మీ రిటర్న్ పాలసీ ఏమిటి?,return_policy
+What sizes are available?,available_sizes
+Do you have this in medium size?,available_sizes
+Which clothing sizes do you offer?,available_sizes
+आपके पास कौन से साइज़ उपलब्ध हैं?,available_sizes
+क्या यह मीडियम साइज़ में उपलब्ध है?,available_sizes
+तुमच्याकडे कोणते साइज उपलब्ध आहेत?,available_sizes
+हे मीडियम साइजमध्ये मिळेल का?,available_sizes
+என்ன அளவுகள் கிடைக்கின்றன?,available_sizes
+இது மீடியம் அளவில் கிடைக்குமா?,available_sizes
+ఏ సైజులు అందుబాటులో ఉన్నాయి?,available_sizes
+ఇది మీడియం సైజులో లభిస్తుందా?,available_sizes
+Can I order a customized cake?,customized_cake
+Do you make birthday cakes on order?,customized_cake
+Can you make a cake with my design?,customized_cake
+क्या आप कस्टमाइज्ड केक बनाते हैं?,customized_cake
+क्या मैं अपनी पसंद का केक ऑर्डर कर सकता हूँ?,customized_cake
+तुम्ही कस्टमाइज्ड केक बनवता का?,customized_cake
+माझ्या डिझाइनप्रमाणे केक बनवू शकता का?,customized_cake
+நான் விருப்பமான வடிவமைப்பில் கேக் ஆர்டர் செய்யலாமா?,customized_cake
+தனிப்பயன் கேக் தயாரிப்பீர்களா?,customized_cake
+మీరు కస్టమైజ్డ్ కేక్ తయారు చేస్తారా?,customized_cake
+నా డిజైన్ ప్రకారం కేక్ తయారు చేయగలరా?,customized_cake
+
+I would like to schedule a doctor's appointment,appointment_booking
+Please arrange a consultation for me,appointment_booking
+मुझे डॉक्टर की अपॉइंटमेंट लेनी है,appointment_booking
+डॉक्टर से मिलने के लिए समय कैसे मिलेगा?,appointment_booking
+நான் மருத்துவரை சந்திக்க நேரம் பதிவு செய்ய வேண்டும்,appointment_booking
+மருத்துவரை சந்திக்க முன்பதிவு செய்வது எப்படி?,appointment_booking
+I want to know about your academic programs,course_information
+Please tell me about the courses available at your institute,course_information
+What educational programs can I enroll in?,course_information
+क्या आपके संस्थान में अलग-अलग पाठ्यक्रम उपलब्ध हैं?,course_information
+आपके संस्थान में कौन से शैक्षणिक कार्यक्रम हैं?,course_information
+आपके यहां कौन-कौन से कोर्स पढ़ाए जाते हैं?,course_information
+मुझे आपकी संस्था के अभ्यासक्रमों की जानकारी चाहिए,course_information
+तुमच्या संस्थेत कोणते शैक्षणिक कार्यक्रम आहेत?,course_information
+आपकी वापसी की शर्तें क्या हैं?,return_policy
+मैं खरीदा हुआ सामान वापस करना चाहता हूँ,return_policy
+वस्तू परत करण्यासाठी काय प्रक्रिया आहे?,return_policy
+खरेदी केलेली वस्तू परत करता येईल का?,return_policy
+பொருளை திருப்பி கொடுப்பதற்கான நடைமுறை என்ன?,return_policy
+வாங்கிய பொருளை திருப்பித் தர முடியுமா?,return_policy
+మీరు కేక్‌ను నా అభిరుచికి అనుగుణంగా తయారు చేస్తారా?,customized_cake
+నా ఇష్టానికి అనుగుణంగా కేక్ ఆర్డర్ చేయవచ్చా?,customized_cake
+మీకు ప్రత్యేక డిజైన్ కేక్ తయారు చేయడం సాధ్యమా?,customized_cake

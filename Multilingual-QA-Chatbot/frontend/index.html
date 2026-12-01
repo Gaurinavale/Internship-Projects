@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Multilingual Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <header class="header">
+            <div class="brand">
+                <div class="brand-icon">AI</div>
+                <div>
+                    <h1>Smart Assistant</h1>
+                    <p>Multilingual Website Support</p>
+                </div>
+            </div>
+
+            <span class="status">
+                <span class="status-dot"></span>
+                Online
+            </span>
+        </header>
+
+        <section class="settings">
+
+            <div class="setting-group">
+                <label for="website">Choose Website</label>
+                <select id="website">
+                    <option value="medical_001">Medical</option>
+                    <option value="education_001">Education</option>
+                    <option value="clothing_001">Clothing</option>
+                    <option value="bakery_001">Bakery</option>
+                </select>
+            </div>
+
+            <div class="setting-group">
+                <label for="language">Select Language</label>
+                <select id="language">
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="mr">मराठी</option>
+                    <option value="ta">தமிழ்</option>
+                    <option value="te">తెలుగు</option>
+                </select>
+            </div>
+
+        </section>
+
+        <main class="chat-container">
+
+            <div class="welcome-message" id="welcomeMessage">
+                <div class="welcome-icon">✦</div>
+                <h2>Hello! How can I help you?</h2>
+                <p>Ask me anything about this website.</p>
+
+                <div class="suggestions">
+                    <button class="suggestion"
+                        data-question="What are your business hours?">
+                        Business hours
+                    </button>
+
+                    <button class="suggestion"
+                        data-question="How can I contact you?">
+                        Contact information
+                    </button>
+
+                    <button class="suggestion"
+                        data-question="I need help">
+                        Get support
+                    </button>
+                </div>
+            </div>
+
+            <div id="chatMessages" class="chat-messages"></div>
+
+            <div id="typingIndicator" class="typing-indicator hidden">
+                Assistant is typing...
+            </div>
+
+        </main>
+
+        <section class="input-section">
+
+            <form id="chatForm">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="sendButton">
+                    Send
+                </button>
+            </form>
+
+            <p class="input-note">
+                AI-generated responses may need verification.
+            </p>
+
+        </section>
+
+        <section class="feedback-section" id="feedbackSection">
+            <p>Was this conversation helpful?</p>
+
+            <div class="feedback-controls">
+                <select id="rating">
+                    <option value="5">★★★★★ Excellent</option>
+                    <option value="4">★★★★ Good</option>
+                    <option value="3">★★★ Average</option>
+                    <option value="2">★★ Poor</option>
+                    <option value="1">★ Very poor</option>
+                </select>
+
+                <input
+                    type="text"
+                    id="feedbackComment"
+                    placeholder="Optional feedback..."
+                >
+
+                <button id="feedbackButton" type="button">
+                    Submit
+                </button>
+            </div>
+
+            <p id="feedbackStatus"></p>
+        </section>
+
+        <footer>
+            Powered by FastAPI, FAISS and Gemini
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

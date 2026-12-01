@@ -1,0 +1,12 @@
+[
+    {
+        "id": "bak_001",
+        "question": "Do you provide home delivery?",
+        "answer": "Yes, we provide home delivery in selected areas. Please contact us to confirm availability."
+    },
+    {
+        "id": "bak_002",
+        "question": "Can I order a customized cake?",
+        "answer": "Yes, you can order customized cakes by contacting our bakery in advance."
+    }
+]

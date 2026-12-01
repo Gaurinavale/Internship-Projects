@@ -1,0 +1,74 @@
+
+{
+  "websites": [
+    {
+      "website_id": "medical_001",
+      "domain": "medical",
+      "faqs": [
+        {
+          "id": "med_001",
+          "question": "What services does the clinic provide?",
+          "answer": "Our clinic provides general consultation, health checkups and specialist appointments."
+        },
+        {
+          "id": "med_002",
+          "question": "How can I book an appointment?",
+          "answer": "You can book an appointment by contacting our clinic reception."
+        },
+        {
+          "id": "med_003",
+          "question": "What are the clinic opening hours?",
+          "answer": "Our clinic is open from 9 AM to 6 PM, Monday to Saturday."
+        }
+      ]
+    },
+    {
+      "website_id": "education_001",
+      "domain": "education",
+      "faqs": [
+        {
+          "id": "edu_001",
+          "question": "What courses are available?",
+          "answer": "We offer undergraduate, postgraduate and professional certification courses."
+        },
+        {
+          "id": "edu_002",
+          "question": "How can I apply for admission?",
+          "answer": "You can apply through the admission section of our website."
+        }
+      ]
+    },
+    {
+      "website_id": "clothing_001",
+      "domain": "clothing",
+      "faqs": [
+        {
+          "id": "cloth_001",
+          "question": "What sizes are available?",
+          "answer": "We offer small, medium, large and extra-large sizes. Availability depends on the product."
+        },
+        {
+          "id": "cloth_002",
+          "question": "What is your return policy?",
+          "answer": "Unused products can be returned within seven days with the original receipt."
+        }
+      ]
+    },
+    {
+      "website_id": "bakery_001",
+      "domain": "bakery",
+      "faqs": [
+        {
+          "id": "bak_001",
+          "question": "Do you provide home delivery?",
+          "answer": "Yes, we provide home delivery in selected areas. Please contact us to confirm availability."
+        },
+        {
+          "id": "bak_002",
+          "question": "Can I order a customized cake?",
+          "answer": "Yes, you can order customized cakes by contacting our bakery in advance."
+        }
+      ]
+    }
+  ]
+}
