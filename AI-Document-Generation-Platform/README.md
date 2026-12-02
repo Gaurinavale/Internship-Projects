@@ -40,6 +40,7 @@ AI-Document-Generation-Platform/
 │   │   ├── api/
 │   │   ├── services/
 │   │   └── workflows/
+│   │
 │   ├── uploads/
 │   ├── generated_documents/
 │   ├── main.py
@@ -47,6 +48,12 @@ AI-Document-Generation-Platform/
 │
 ├── frontend/
 │   ├── src/
+│   │   ├── assets/
+│   │   ├── App.css
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
+│   │
 │   ├── package.json
 │   └── index.html
 │
